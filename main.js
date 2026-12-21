@@ -80,7 +80,7 @@
           (p.action ? "<li><b>Action</b> " + t(p.action) + "</li>" : "") +
           (p.result ? "<li><b>Result</b> <strong>" + t(p.result) + "</strong></li>" : "") + "</ul>" +
           '<ul class="chips">' + (p.tags || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
-          '<div class="cta">' + link(l.details, "Case study", "small") + link(l.demo, "Demo", "small ghost") + link(l.repo, "Code", "small ghost") + "</div>" +
+          '<div class="cta">' + link(l.details, /doi\.org/.test(l.details) ? "Paper" : "Case study", "small") + link(l.demo, "Demo", "small ghost") + link(l.repo, "Code", "small ghost") + "</div>" +
           "</article>";
       }).join("");
     };

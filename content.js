@@ -71,14 +71,14 @@ window.PORTFOLIO = {
       {
         title: "Project SPARTA: Predicting earthquake recurrence",
         category: "Data Science & AI",
-        year: "",                                     // [PLACEHOLDER] add year
+        year: "2024",
         image: "",
-        summary: "Data Scientist capstone: machine learning on PHIVOLCS earthquake data to predict earthquake recurrence.",
-        problem: "[PLACEHOLDER] Why this matters (e.g. disaster preparedness for X region).",
-        action: "Cleaned and explored PHIVOLCS seismic records and trained machine learning models in Jupyter.",
-        result: "[PLACEHOLDER] Model accuracy / key finding.",
-        tags: ["Python", "Machine Learning", "Jupyter"],
-        links: { details: "", repo: "https://github.com/edmarbeatingo/Project_SPARTA-Data_Scientist_Capstone_Project", demo: "" }
+        summary: "Data Scientist capstone, published as a preprint: machine learning on PHIVOLCS earthquake records to find high-risk areas in the Philippines.",
+        problem: "Find patterns and high-risk areas in Philippine earthquake data to support disaster preparedness.",
+        action: "Analyzed PHIVOLCS records (2016 onward) in Python and trained a Random Forest to flag quakes of magnitude 5.5 or higher.",
+        result: "ROC AUC of about 0.71; historical frequency and time since the last quake were the strongest predictors.",
+        tags: ["Python", "Random Forest", "Geospatial", "Jupyter"],
+        links: { details: "https://doi.org/10.13140/RG.2.2.24530.88006", repo: "https://github.com/edmarbeatingo/Project_SPARTA-Data_Scientist_Capstone_Project", demo: "" }
       },
       {
         title: "Sales order automation with Google Apps Script",
@@ -185,7 +185,7 @@ window.PORTFOLIO = {
   education: {
     show: true,
     items: [
-      { degree: "[PLACEHOLDER] BS Industrial Engineering", school: "University Name", year: "2019", note: "" }
+      { degree: "[PLACEHOLDER] BS Industrial Engineering", school: "Foundation University, Dumaguete (guess: listed as your affiliation on your 2024 paper)", year: "", note: "" }
     ]
   },
 
