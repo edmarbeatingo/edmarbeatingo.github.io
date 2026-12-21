@@ -22,7 +22,7 @@ window.PORTFOLIO = {
     headline: "Industrial & Systems Engineer · AI Engineer & Data Scientist · Lean Six Sigma Black Belt",
     postNominals: "StudIEAust, SIIEA, CLSSBB",
     tagline: "I apply systems engineering, Lean Six Sigma and AI to fix business processes: from ISO management systems and workflow automation to machine learning and analytics.",
-    photo: "assets/img/profile.svg",                 // replace with assets/img/profile.jpg
+    photo: "assets/img/profile.jpg",                 // square photo, about 600x600
     location: "Bayawan City, Negros Oriental, Philippines",
     availability: "Open to opportunities",
     workModes: ["Remote", "Hybrid", "On-site"],
