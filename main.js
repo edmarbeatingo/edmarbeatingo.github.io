@@ -41,7 +41,7 @@
   // Hero
   $("availability").textContent = P.availability || "";
   if (!P.availability) $("availability").hidden = true;
-  $("name").innerHTML = t(P.name); $("name").className = ph(P.name);
+  $("name").innerHTML = t(P.name) + (P.postNominals ? ' <span class="postnominals">' + esc(P.postNominals) + "</span>" : ""); $("name").className = ph(P.name);
   $("headline").innerHTML = t(P.headline); $("headline").className = "headline" + ph(P.headline);
   $("tagline").innerHTML = t(P.tagline); $("tagline").className = "tagline" + ph(P.tagline);
   $("photo").src = P.photo || ""; $("photo").alt = "Photo of " + t(P.name);

@@ -20,6 +20,7 @@ window.PORTFOLIO = {
   profile: {
     name: "Edmar Beatingo",
     headline: "Industrial & Systems Engineer · AI Engineer & Data Scientist · Lean Six Sigma Black Belt",
+    postNominals: "StudIEAust, SIIEA, CLSSBB",
     tagline: "I apply systems engineering, Lean Six Sigma and AI to fix business processes: from ISO management systems and workflow automation to machine learning and analytics.",
     photo: "assets/img/profile.svg",                 // replace with assets/img/profile.jpg
     location: "Bayawan City, Negros Oriental, Philippines",
@@ -33,12 +34,12 @@ window.PORTFOLIO = {
       website: "",
       calendly: ""                                    // booking link for interviews, optional
     },
-    cvPdf: "",                                       // set to "assets/docs/cv.pdf" once the CV PDF is added
+    cvPdf: "assets/docs/Edmar_Beatingo_CV.pdf",      // replace this file to update your CV
     highlights: [
       { value: "10+", label: "Years in engineering, operations & consulting" },
       { value: "12", label: "Retail stores managed as Branch Manager" },
       { value: "18+", label: "Certifications & credentials" },
-      { value: "4", label: "Professional affiliations" }
+      { value: "6", label: "Professional affiliations" }
     ]
   },
 
@@ -318,7 +319,9 @@ window.PORTFOLIO = {
       { name: "International Council on Systems Engineering (INCOSE)", role: "Individual Member", since: "2026", url: "https://www.incose.org", logo: "" },
       { name: "Analytics & Artificial Intelligence Association of the Philippines (AAP)", role: "Individual Member", since: "2026", url: "", logo: "" },
       { name: "Philippine Society for Quality (PSQ)", role: "Individual Member", since: "2026", url: "", logo: "" },
-      { name: "Philippine Institute of Industrial Engineers (PIIE)", role: "Individual Member", since: "2025", url: "", logo: "" }
+      { name: "Philippine Institute of Industrial Engineers (PIIE)", role: "Individual Member", since: "2025", url: "", logo: "" },
+      { name: "Industrial Engineers Australia (IEA)", role: "Student Member, Overseas Division · post-nominal SIIEA", since: "", url: "", logo: "" },
+      { name: "Engineers Australia", role: "Student Member · post-nominal StudIEAust", since: "", url: "https://www.engineersaustralia.org.au", logo: "" }
     ]
   },
 
