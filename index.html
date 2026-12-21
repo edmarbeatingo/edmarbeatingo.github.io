@@ -1,108 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Edmar Beatingo | AI & Data Portfolio</title>
-  <style>
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f9f9f9;
-      color: #333;
-    }
-    header {
-      background-color: #023047;
-      color: #fff;
-      padding: 40px 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin-bottom: 10px;
-    }
-    header p {
-      margin: 0;
-      font-size: 18px;
-    }
-    .container {
-      max-width: 900px;
-      margin: auto;
-      padding: 40px 20px;
-    }
-    section {
-      margin-bottom: 50px;
-    }
-    h2 {
-      color: #023047;
-      border-bottom: 2px solid #219ebc;
-      padding-bottom: 10px;
-    }
-    ul {
-      padding-left: 20px;
-    }
-    a {
-      color: #0077b6;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    footer {
-      background-color: #023047;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-      font-size: 14px;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Professional portfolio">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js"></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header>
-    <h1>Edmar Beatingo</h1>
-    <p>AI & Data Science Professional | Azure Certified | Lean Six Sigma Black Belt</p>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" id="brand"></a>
+      <nav class="nav" id="nav" aria-label="Sections"></nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark theme" title="Theme">◐</button>
+        <button class="icon-btn menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
   </header>
 
-  <div class="container">
-
-    <section id="about">
-      <h2>About Me</h2>
-      <p>I’m an experienced Industrial Engineer, Microsoft Certified Azure Data Scientist Associate, and DataCamp Certified AI Engineer Associate. With strong foundations in warehouse management, retail operations, and process improvement, I’ve transitioned into AI and data science through continuous upskilling via Coursera, DataCamp, LinkedIn, and Udemy.</p>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="status" id="availability"></p>
+          <h1 id="name"></h1>
+          <p class="headline" id="headline"></p>
+          <p class="tagline" id="tagline"></p>
+          <div class="cta" id="hero-cta"></div>
+          <ul class="meta" id="hero-meta"></ul>
+        </div>
+        <img class="photo" id="photo" alt="">
+      </div>
+      <div class="wrap">
+        <dl class="stats" id="highlights"></dl>
+      </div>
     </section>
 
-    <section id="projects">
-      <h2>Portfolio Projects</h2>
-      <ul>
-        <li><a href="https://github.com/edmarbeatingo/Project_SPARTA-Data_Scientist_Capstone_Project" target="_blank">Machine Learning Model for Philippine Earthquake Prediction</a></li>
-        <li><a href="https://github.com/edmarbeatingo/Excelerate_Internship_Project-Student_Engagement_Churn_Analysis" target="_blank">Student Engagement Churn Analysis (Excelerate)</a></li>
-        <li><a href="https://github.com/edmarbeatingo/Datacamp_Project-Data_Driven_Product_Management-Market_Analysis" target="_blank">Data-Driven Product Management Market Analysis</a></li>
-      </ul>
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2>Introduction</h2>
+        <div class="about-grid">
+          <div id="about-text"></div>
+          <aside class="card">
+            <h3>Roles I'm targeting</h3>
+            <ul class="ticks" id="target-roles"></ul>
+          </aside>
+        </div>
+        <div class="skills" id="skills"></div>
+      </div>
     </section>
 
-    <section id="certifications">
-      <h2>Certifications</h2>
-      <ul>
-        <li>Microsoft Certified: Azure Data Scientist Associate</li>
-        <li>DataCamp Certified: Associate AI Engineer</li>
-        <li>Lean Six Sigma Black Belt (IMC UAE)</li>
-        <li>Occupational Safety & Health (Philippines)</li>
-        <li>Registered Safety Manager (Arizona, USA)</li>
-      </ul>
+    <section id="projects" class="section alt">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="lead">Each project is written as problem, action and result. Use the filters to browse by area.</p>
+        <div class="filters" id="filters" role="toolbar" aria-label="Filter projects"></div>
+        <div class="grid projects" id="project-list"></div>
+      </div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:beatingoedmar@gmail.com">beatingoedmar@gmail.com</a></p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/edmar-beatingo-9a25601aa/" target="_blank">linkedin.com/in/edmar-beatingo</a></p>
-      <p>GitHub: <a href="https://github.com/edmarbeatingo" target="_blank">github.com/edmarbeatingo</a></p>
+    <section id="cv" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>CV</h2>
+          <div class="cta" id="cv-actions"></div>
+        </div>
+        <div class="cv-grid">
+          <div>
+            <h3>Experience</h3>
+            <ol class="timeline" id="experience"></ol>
+          </div>
+          <div>
+            <h3>Education</h3>
+            <ul class="plain" id="education"></ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-  </div>
+    <section id="credentials" class="section alt">
+      <div class="wrap">
+        <h2>Credentials</h2>
+        <p class="lead">Licenses and certifications, with links to verify them.</p>
+        <div class="grid creds" id="credential-list"></div>
+      </div>
+    </section>
 
-  <footer>
-    &copy; 2025 Edmar Beatingo | Built for GitHub Pages
+    <section id="pitch" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Pitch deck</h2>
+          <div class="cta" id="pitch-actions"></div>
+        </div>
+        <div class="deck" id="deck" tabindex="0" aria-roledescription="carousel" aria-label="Pitch deck slides">
+          <div class="slide" id="slide" aria-live="polite"></div>
+          <div class="deck-controls">
+            <button class="btn ghost" id="prev" aria-label="Previous slide">←</button>
+            <span id="slide-count"></span>
+            <button class="btn ghost" id="next" aria-label="Next slide">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="affiliations" class="section alt">
+      <div class="wrap">
+        <h2>Affiliations</h2>
+        <div class="grid affils" id="affiliation-list"></div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="wrap">
+        <h2>What people say</h2>
+        <div class="grid quotes" id="testimonial-list"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="wrap">
+        <h2>Let's talk</h2>
+        <p class="lead" id="contact-lead"></p>
+        <div class="cta" id="contact-cta"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap" id="footer"></div>
   </footer>
 
+  <script src="main.js"></script>
 </body>
 </html>
